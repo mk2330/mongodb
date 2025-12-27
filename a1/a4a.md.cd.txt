@@ -1,0 +1,11 @@
+#01
+C:\Windows\System32>d:
+
+#02
+D:\>cd mk
+
+#03
+D:\mk>md "nosql/mongodb"
+
+#04
+D:\mk>cd "nosql/mongodb"

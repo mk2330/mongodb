@@ -1,0 +1,15 @@
+D:\mk\nosql\mongodb>mongosh
+Current Mongosh Log ID: 694918617b1fb4ca911e2620
+Connecting to:          mongodb://127.0.0.1:27017/?directConnection=true&serverSelectionTimeoutMS=2000&appName=mongosh+2.5.10
+Using MongoDB:          8.0.5
+Using Mongosh:          2.5.10
+
+For mongosh info see: https://www.mongodb.com/docs/mongodb-shell/
+
+------
+   The server generated these startup warnings when booting
+   2025-12-22T13:46:21.671+05:30: Access control is not enabled for the database. Read and write access to data and configuration is unrestricted
+------
+
+test> version()
+2.5.10

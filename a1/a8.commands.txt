@@ -1,0 +1,5 @@
+#01
+test> show collections
+
+#02
+test> show tables

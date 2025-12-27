@@ -1,0 +1,7 @@
+D:\mk\nosql\mongodb>mongosh --nodb
+Current Mongosh Log ID: 6949182d6a8a01127b1e2620
+Using Mongosh:          2.5.10
+
+For mongosh info see: https://www.mongodb.com/docs/mongodb-shell/
+
+> exit()

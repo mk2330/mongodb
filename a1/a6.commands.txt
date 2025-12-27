@@ -1,0 +1,27 @@
+#01
+test> "Sun day".length
+7
+
+#02
+test> '5' + '9'
+59
+
+#03
+test> parseInt('5') + parseInt('9')
+14
+
+#04
+test> 5 + 9
+14
+
+#05
+test> '5.2' + '6.8'
+5.26.8
+
+#06
+test> parseFloat('5.9') + parseFloat('6.8')
+12.7
+
+#08
+test> 5.2 + 6.8
+12

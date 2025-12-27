@@ -1,0 +1,1 @@
+C:\Windows\System32>python -c "from pymongo import MongoClient"

@@ -1,0 +1,8 @@
+C:\Windows\System32>pip show pymongo
+Name: pymongo
+Version: 4.15.5
+Summary: PyMongo - the Official MongoDB Python driver
+Home-page: https://www.mongodb.org
+Author: The MongoDB Python Team
+Author-email:
+License: Apache License
